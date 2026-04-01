@@ -1,0 +1,10 @@
+{
+  "name": "hn-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for posting to Hacker News — submit stories, post comments, check your submissions.",
+  "author": "booklib-ai",
+  "license": "MIT",
+  "scripts": {
+    "start": "python3 server.py"
+  }
+}
